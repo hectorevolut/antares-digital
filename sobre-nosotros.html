@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<!-- Sobre nosotros. Textos de ejemplo hasta tener los reales. -->
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sobre nosotros · Antares Digital</title>
+  <meta name="description" content="Conoce quiénes somos, cómo trabajamos y qué nos mueve al crear cada contenido formativo.">
+  <link rel="preload" href="fuentes/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fuentes/nunito.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/estilos.css">
+  <!-- Marca que hay JavaScript antes de pintar: sin JS, el menú móvil se ve abierto y sin botón -->
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="js/menu.js" defer></script>
+</head>
+<body>
+  <!-- Para teclado y lectores de pantalla: salta la cabecera -->
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- ============ CABECERA (igual en las 4 páginas; solo cambia la página activa) ============ -->
+  <header class="cabecera">
+    <div class="contenedor cabecera__fila">
+      <a class="cabecera__logo" href="index.html">
+        <img src="img/logo.png" alt="Antares Digital, ir a Inicio" width="107" height="56">
+      </a>
+
+      <!-- Móvil: este botón abre y cierra el menú (js/menu.js) -->
+      <button class="cabecera__boton-menu" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="solo-lectores">Abrir menú</span>
+        <svg class="icono-abrir" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+          <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+        <svg class="icono-cerrar" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+          <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <div class="cabecera__panel" id="menu-principal">
+        <nav aria-label="Principal">
+          <ul class="menu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="sobre-nosotros.html" aria-current="page">Sobre nosotros</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+
+        <!-- Selector de idioma. «Idioma 2» es un marcador hasta elegir el segundo idioma -->
+        <div class="idioma">
+          <!-- Escritorio: botón «ES ▾» con desplegable (js/menu.js).
+               Móvil: título «Idioma» y los idiomas como dos botones, siempre a la vista -->
+          <button class="idioma__boton" type="button" aria-expanded="false" aria-controls="lista-idiomas">
+            <span class="solo-lectores">Idioma: </span>ES
+          </button>
+          <p class="idioma__titulo" id="titulo-idioma">Idioma</p>
+          <ul class="idioma__lista" id="lista-idiomas" aria-labelledby="titulo-idioma">
+            <li><a href="sobre-nosotros.html" lang="es" aria-current="true">Español <span>ES</span></a></li>
+            <li><a href="#" aria-disabled="true">Idioma 2 <span>—</span></a></li>
+          </ul>
+        </div>
+
+        <!-- En el HTML, estilo secundario en todas las páginas -->
+        <a class="boton-secundario cabecera__contactar" href="contacto.html">Contactar</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- ============ TÍTULO DE PÁGINA ============ -->
+    <section class="banner titulo-pagina" aria-labelledby="titulo-pagina">
+      <div class="contenedor">
+        <nav aria-label="Migas de pan">
+          <ol class="migas">
+            <li><a href="index.html">Inicio</a></li>
+            <li aria-current="page">Sobre nosotros</li>
+          </ol>
+        </nav>
+        <h1 id="titulo-pagina">Sobre nosotros</h1>
+        <p class="entradilla">Conoce quiénes somos, cómo trabajamos y qué nos mueve al crear cada contenido formativo.</p>
+      </div>
+    </section>
+
+    <!-- ============ QUIÉNES SOMOS (2.3): en móvil, texto y debajo la imagen; en escritorio, imagen a la izquierda ============ -->
+    <section class="seccion" aria-labelledby="titulo-quienes">
+      <div class="contenedor imagen-texto">
+        <div>
+          <h2 id="titulo-quienes">Quiénes somos</h2>
+          <p>Somos un equipo dedicado a la creación de contenidos formativos para empresas. Trabajamos junto a cada
+            organización para entender qué necesita aprender su equipo y cómo lo va a aplicar en su día a día.</p>
+          <p>Con esa información preparamos materiales claros y cercanos, pensados para el entorno digital y fáciles de
+            actualizar cuando cambian las necesidades.</p>
+          <p class="marcador">Trayectoria de la empresa, pendiente de que el equipo la confirme.</p>
+        </div>
+        <div class="hueco hueco--4x3" role="img" aria-label="Imagen del equipo, pendiente">
+          <span aria-hidden="true">Imagen del equipo</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MISIÓN, VISIÓN Y VALORES: propuesta pendiente de confirmar por la empresa ============ -->
+    <section class="seccion seccion-alterna" aria-labelledby="titulo-mision">
+      <div class="contenedor">
+        <h2 id="titulo-mision">Misión, visión y valores</h2>
+        <ul class="tarjetas">
+          <li class="tarjeta">
+            <span class="icono" aria-hidden="true">
+              <svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="11"/><circle cx="28" cy="28" r="6"/><circle cx="28" cy="28" r="1.5"/></svg>
+            </span>
+            <h3>Misión</h3>
+            <p>Ayudar a las empresas a formar a sus equipos con contenidos claros, útiles y fáciles de seguir.</p>
+          </li>
+          <li class="tarjeta">
+            <span class="icono" aria-hidden="true">
+              <svg viewBox="0 0 56 56"><path d="M15 28q13-12 26 0-13 12-26 0z"/><circle cx="28" cy="28" r="4"/></svg>
+            </span>
+            <h3>Visión</h3>
+            <p>Que aprender en el trabajo sea sencillo: formación digital al alcance de cualquier persona de la organización.</p>
+          </li>
+          <li class="tarjeta">
+            <span class="icono" aria-hidden="true">
+              <svg viewBox="0 0 56 56"><path d="M28 38c-8-6-12-9.5-12-13.5 0-3 2.3-5 5-5 2.5 0 4.5 1.5 7 4 2.5-2.5 4.5-4 7-4 2.7 0 5 2 5 5 0 4-4 7.5-12 13.5z"/></svg>
+            </span>
+            <h3>Valores</h3>
+            <p>Cercanía, creatividad, enfoque digital y fiabilidad en cada entrega.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ EQUIPO (2.5): 4 fichas sin tarjeta; fotos y nombres, marcadores ============ -->
+    <section class="seccion" aria-labelledby="titulo-equipo">
+      <div class="contenedor">
+        <h2 id="titulo-equipo">Equipo</h2>
+        <p class="entradilla-seccion">Las personas que están detrás de cada contenido.</p>
+        <ul class="equipo">
+          <li class="ficha">
+            <div class="hueco hueco--1x1" role="img" aria-label="Foto, pendiente"><span aria-hidden="true">Foto</span></div>
+            <h3>Nombre Apellido</h3>
+            <p>Cargo</p>
+          </li>
+          <li class="ficha">
+            <div class="hueco hueco--1x1" role="img" aria-label="Foto, pendiente"><span aria-hidden="true">Foto</span></div>
+            <h3>Nombre Apellido</h3>
+            <p>Cargo</p>
+          </li>
+          <li class="ficha">
+            <div class="hueco hueco--1x1" role="img" aria-label="Foto, pendiente"><span aria-hidden="true">Foto</span></div>
+            <h3>Nombre Apellido</h3>
+            <p>Cargo</p>
+          </li>
+          <li class="ficha">
+            <div class="hueco hueco--1x1" role="img" aria-label="Foto, pendiente"><span aria-hidden="true">Foto</span></div>
+            <h3>Nombre Apellido</h3>
+            <p>Cargo</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ FRANJA SIMPLE (2.6): título, texto y botón ============ -->
+    <section class="seccion seccion-alterna" aria-labelledby="titulo-hablamos">
+      <div class="contenedor franja">
+        <div>
+          <h2 id="titulo-hablamos">¿Hablamos?</h2>
+          <p>Cuéntanos qué necesita tu equipo y te ayudamos a preparar su formación.</p>
+        </div>
+        <a class="boton-principal" href="contacto.html">Contactar</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ PIE (igual en las 4 páginas) ============ -->
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie__bloques">
+        <div class="pie__bloque">
+          <img src="img/logo-negativo.png" alt="Antares Digital" width="122" height="64">
+          <p>Creación de contenidos formativos para empresas.</p>
+        </div>
+        <div class="pie__bloque">
+          <h2>Contacto</h2>
+          <dl>
+            <dt>Dirección</dt><dd>Dato de ejemplo</dd>
+            <dt>Teléfono</dt><dd>Dato de ejemplo</dd>
+            <dt>Correo electrónico</dt><dd>Dato de ejemplo</dd>
+          </dl>
+        </div>
+        <nav class="pie__bloque" aria-label="Enlaces del pie">
+          <h2>Enlaces</h2>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="sobre-nosotros.html">Sobre nosotros</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+        <div class="pie__bloque">
+          <h2>Redes sociales</h2>
+          <ul class="pie__redes">
+            <li><a href="#">Red 1</a></li>
+            <li><a href="#">Red 2</a></li>
+            <li><a href="#">Red 3</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pie__legal">
+        <p>© 2026 Antares Digital. Todos los derechos reservados.</p>
+        <ul>
+          <li><a href="#">Aviso legal</a></li>
+          <li><a href="#">Política de privacidad</a></li>
+          <li><a href="#">Política de cookies</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

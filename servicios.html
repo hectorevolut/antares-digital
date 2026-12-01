@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<!-- Servicios. Textos de ejemplo hasta tener los reales. -->
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Servicios · Antares Digital</title>
+  <meta name="description" content="Te contamos qué contenidos formativos preparamos para empresas y cómo podemos ayudar a tu equipo.">
+  <link rel="preload" href="fuentes/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fuentes/nunito.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/estilos.css">
+  <!-- Marca que hay JavaScript antes de pintar: sin JS, el menú móvil se ve abierto y sin botón -->
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="js/menu.js" defer></script>
+</head>
+<body>
+  <!-- Para teclado y lectores de pantalla: salta la cabecera -->
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- ============ CABECERA (igual en las 4 páginas; solo cambia la página activa) ============ -->
+  <header class="cabecera">
+    <div class="contenedor cabecera__fila">
+      <a class="cabecera__logo" href="index.html">
+        <img src="img/logo.png" alt="Antares Digital, ir a Inicio" width="107" height="56">
+      </a>
+
+      <!-- Móvil: este botón abre y cierra el menú (js/menu.js) -->
+      <button class="cabecera__boton-menu" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="solo-lectores">Abrir menú</span>
+        <svg class="icono-abrir" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+          <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+        <svg class="icono-cerrar" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+          <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <div class="cabecera__panel" id="menu-principal">
+        <nav aria-label="Principal">
+          <ul class="menu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="sobre-nosotros.html">Sobre nosotros</a></li>
+            <li><a href="servicios.html" aria-current="page">Servicios</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+
+        <!-- Selector de idioma. «Idioma 2» es un marcador hasta elegir el segundo idioma -->
+        <div class="idioma">
+          <!-- Escritorio: botón «ES ▾» con desplegable (js/menu.js).
+               Móvil: título «Idioma» y los idiomas como dos botones, siempre a la vista -->
+          <button class="idioma__boton" type="button" aria-expanded="false" aria-controls="lista-idiomas">
+            <span class="solo-lectores">Idioma: </span>ES
+          </button>
+          <p class="idioma__titulo" id="titulo-idioma">Idioma</p>
+          <ul class="idioma__lista" id="lista-idiomas" aria-labelledby="titulo-idioma">
+            <li><a href="servicios.html" lang="es" aria-current="true">Español <span>ES</span></a></li>
+            <li><a href="#" aria-disabled="true">Idioma 2 <span>—</span></a></li>
+          </ul>
+        </div>
+
+        <!-- En el HTML, estilo secundario en todas las páginas -->
+        <a class="boton-secundario cabecera__contactar" href="contacto.html">Contactar</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- ============ TÍTULO DE PÁGINA ============ -->
+    <section class="banner titulo-pagina" aria-labelledby="titulo-pagina">
+      <div class="contenedor">
+        <nav aria-label="Migas de pan">
+          <ol class="migas">
+            <li><a href="index.html">Inicio</a></li>
+            <li aria-current="page">Servicios</li>
+          </ol>
+        </nav>
+        <h1 id="titulo-pagina">Servicios</h1>
+        <p class="entradilla">Te contamos qué contenidos formativos preparamos para empresas y cómo podemos ayudar a tu equipo.</p>
+      </div>
+    </section>
+
+    <!-- ============ CATÁLOGO: sin H2 visible, como en el wireframe v3; el H2 oculto es para lectores de pantalla.
+         Nombres, textos e iconos 4–6: marcadores pendientes de que el equipo los confirme.
+         Enlace de las tarjetas: «Más información →» ============ -->
+    <section class="seccion" aria-labelledby="titulo-catalogo">
+      <div class="contenedor">
+        <h2 class="solo-lectores" id="titulo-catalogo">Catálogo de servicios</h2>
+        <ul class="tarjetas">
+          <li class="tarjeta">
+            <span class="icono" aria-hidden="true">
+              <svg viewBox="0 0 56 56"><path d="M19 16h12l6 6v18H19zM24 29h9M24 34h9"/></svg>
+            </span>
+            <h3>Servicio 1</h3>
+            <p>Descripción breve del servicio, pendiente de que el equipo la confirme.</p>
+            <a class="enlace-flecha" href="contacto.html?servicio=1">Más información<span class="solo-lectores"> sobre el servicio 1</span> →</a>
+          </li>
+          <li class="tarjeta">
+            <span class="icono" aria-hidden="true">
+              <svg viewBox="0 0 56 56"><rect x="15" y="18" width="26" height="20" rx="3"/><path d="M25 23l8 5-8 5z"/></svg>
+            </span>
+            <h3>Servicio 2</h3>
+            <p>Descripción breve del servicio, pendiente de que el equipo la confirme.</p>
+            <a class="enlace-flecha" href="contacto.html?servicio=2">Más información<span class="solo-lectores"> sobre el servicio 2</span> →</a>
+          </li>
+          <li class="tarjeta">
+            <span class="icono" aria-hidden="true">
+              <svg viewBox="0 0 56 56"><rect x="15" y="17" width="26" height="17" rx="2"/><path d="M22 40h12M28 34v6"/></svg>
+            </span>
+            <h3>Servicio 3</h3>
+            <p>Descripción breve del servicio, pendiente de que el equipo la confirme.</p>
+            <a class="enlace-flecha" href="contacto.html?servicio=3">Más información<span class="solo-lectores"> sobre el servicio 3</span> →</a>
+          </li>
+          <li class="tarjeta">
+            <span class="icono" aria-hidden="true">
+              <svg viewBox="0 0 56 56"><path d="M18 22l2 2 4-4M18 33l2 2 4-4M29 22h10M29 34h10"/></svg>
+            </span>
+            <h3>Servicio 4</h3>
+            <p>Descripción breve del servicio, pendiente de que el equipo la confirme.</p>
+            <a class="enlace-flecha" href="contacto.html?servicio=4">Más información<span class="solo-lectores"> sobre el servicio 4</span> →</a>
+          </li>
+          <li class="tarjeta">
+            <span class="icono" aria-hidden="true">
+              <svg viewBox="0 0 56 56"><path d="M18 34v-5a10 10 0 0 1 20 0v5"/><rect x="17" y="31" width="5" height="8" rx="2"/><rect x="34" y="31" width="5" height="8" rx="2"/></svg>
+            </span>
+            <h3>Servicio 5</h3>
+            <p>Descripción breve del servicio, pendiente de que el equipo la confirme.</p>
+            <a class="enlace-flecha" href="contacto.html?servicio=5">Más información<span class="solo-lectores"> sobre el servicio 5</span> →</a>
+          </li>
+          <li class="tarjeta">
+            <span class="icono" aria-hidden="true">
+              <svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="4"/><path d="M28 17v4M28 35v4M17 28h4M35 28h4M20.2 20.2l2.8 2.8M33 33l2.8 2.8M35.8 20.2L33 23M23 33l-2.8 2.8"/></svg>
+            </span>
+            <h3>Servicio 6</h3>
+            <p>Descripción breve del servicio, pendiente de que el equipo la confirme.</p>
+            <a class="enlace-flecha" href="contacto.html?servicio=6">Más información<span class="solo-lectores"> sobre el servicio 6</span> →</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ FRANJA SIMPLE (2.4) ============ -->
+    <section class="seccion seccion-alterna" aria-labelledby="titulo-mas-info">
+      <div class="contenedor franja">
+        <div>
+          <h2 id="titulo-mas-info">¿Necesitas más información?</h2>
+          <p>Si no encuentras lo que buscas o tienes alguna duda, escríbenos y lo vemos juntos.</p>
+        </div>
+        <a class="boton-principal" href="contacto.html">Pedir información</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ PIE (igual en las 4 páginas) ============ -->
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie__bloques">
+        <div class="pie__bloque">
+          <img src="img/logo-negativo.png" alt="Antares Digital" width="122" height="64">
+          <p>Creación de contenidos formativos para empresas.</p>
+        </div>
+        <div class="pie__bloque">
+          <h2>Contacto</h2>
+          <dl>
+            <dt>Dirección</dt><dd>Dato de ejemplo</dd>
+            <dt>Teléfono</dt><dd>Dato de ejemplo</dd>
+            <dt>Correo electrónico</dt><dd>Dato de ejemplo</dd>
+          </dl>
+        </div>
+        <nav class="pie__bloque" aria-label="Enlaces del pie">
+          <h2>Enlaces</h2>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="sobre-nosotros.html">Sobre nosotros</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+        <div class="pie__bloque">
+          <h2>Redes sociales</h2>
+          <ul class="pie__redes">
+            <li><a href="#">Red 1</a></li>
+            <li><a href="#">Red 2</a></li>
+            <li><a href="#">Red 3</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pie__legal">
+        <p>© 2026 Antares Digital. Todos los derechos reservados.</p>
+        <ul>
+          <li><a href="#">Aviso legal</a></li>
+          <li><a href="#">Política de privacidad</a></li>
+          <li><a href="#">Política de cookies</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

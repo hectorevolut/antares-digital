@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<!-- Inicio. Textos de ejemplo hasta tener los reales. -->
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio · Antares Digital</title>
+  <meta name="description" content="Creamos contenidos de formación para empresas: claros, cercanos y pensados para el entorno digital.">
+  <link rel="preload" href="fuentes/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fuentes/nunito.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/estilos.css">
+  <!-- Marca que hay JavaScript antes de pintar: sin JS, el menú móvil se ve abierto y sin botón -->
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="js/menu.js" defer></script>
+  <script src="js/formulario.js" defer></script>
+</head>
+<body>
+  <!-- Para teclado y lectores de pantalla: salta la cabecera -->
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- ============ CABECERA (igual en las 4 páginas; solo cambia la página activa) ============ -->
+  <header class="cabecera">
+    <div class="contenedor cabecera__fila">
+      <a class="cabecera__logo" href="index.html">
+        <img src="img/logo.png" alt="Antares Digital, ir a Inicio" width="107" height="56">
+      </a>
+
+      <!-- Móvil: este botón abre y cierra el menú (js/menu.js) -->
+      <button class="cabecera__boton-menu" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="solo-lectores">Abrir menú</span>
+        <svg class="icono-abrir" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+          <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+        <svg class="icono-cerrar" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+          <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <div class="cabecera__panel" id="menu-principal">
+        <nav aria-label="Principal">
+          <ul class="menu">
+            <li><a href="index.html" aria-current="page">Inicio</a></li>
+            <li><a href="sobre-nosotros.html">Sobre nosotros</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+
+        <!-- Selector de idioma. «Idioma 2» es un marcador hasta elegir el segundo idioma -->
+        <div class="idioma">
+          <!-- Escritorio: botón «ES ▾» con desplegable (js/menu.js).
+               Móvil: título «Idioma» y los idiomas como dos botones, siempre a la vista -->
+          <button class="idioma__boton" type="button" aria-expanded="false" aria-controls="lista-idiomas">
+            <span class="solo-lectores">Idioma: </span>ES
+          </button>
+          <p class="idioma__titulo" id="titulo-idioma">Idioma</p>
+          <ul class="idioma__lista" id="lista-idiomas" aria-labelledby="titulo-idioma">
+            <li><a href="index.html" lang="es" aria-current="true">Español <span>ES</span></a></li>
+            <li><a href="#" aria-disabled="true">Idioma 2 <span>—</span></a></li>
+          </ul>
+        </div>
+
+        <!-- En el HTML, estilo secundario en todas las páginas -->
+        <a class="boton-secundario cabecera__contactar" href="contacto.html">Contactar</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- ============ BIENVENIDA Y BANNER ============ -->
+    <section class="banner" aria-labelledby="titulo-banner">
+      <div class="contenedor banner__rejilla">
+        <div class="banner__texto">
+          <h1 id="titulo-banner">Contenidos formativos que se <span class="destacada">entienden</span></h1>
+          <p>Creamos contenidos de formación para empresas: claros, cercanos y pensados para el entorno digital.</p>
+          <div class="banner__botones">
+            <a class="boton-principal" href="contacto.html">Contactar</a>
+            <a class="boton-secundario" href="servicios.html">Ver servicios</a>
+          </div>
+        </div>
+        <!-- Hueco para la imagen del banner (la pondrá el equipo) -->
+        <div class="hueco hueco--banner" role="img" aria-label="Imagen del banner, pendiente">
+          <span aria-hidden="true">Imagen del banner</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ QUIÉNES SOMOS ============ -->
+    <section class="seccion" aria-labelledby="titulo-quienes">
+      <div class="contenedor dos-columnas">
+        <h2 id="titulo-quienes">Quiénes somos</h2>
+        <div>
+          <p>Somos un equipo dedicado a la creación de contenidos formativos para empresas. Escuchamos qué necesita
+            cada organización y lo convertimos en materiales claros, cercanos y fáciles de usar.</p>
+          <a class="enlace-flecha" href="sobre-nosotros.html">Conocer la empresa →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICIOS DESTACADOS ============ -->
+    <section class="seccion" aria-labelledby="titulo-servicios">
+      <div class="contenedor">
+        <h2 id="titulo-servicios">Nuestros servicios</h2>
+        <ul class="tarjetas">
+          <li class="tarjeta">
+            <span class="icono" aria-hidden="true">
+              <svg viewBox="0 0 56 56"><path d="M19 16h12l6 6v18H19zM24 29h9M24 34h9"/></svg>
+            </span>
+            <h3>Servicio 1</h3>
+            <p>Descripción breve del servicio, pendiente de que el equipo la confirme.</p>
+            <a class="enlace-flecha" href="contacto.html?servicio=1">Más información<span class="solo-lectores"> sobre el servicio 1</span> →</a>
+          </li>
+          <li class="tarjeta">
+            <span class="icono" aria-hidden="true">
+              <svg viewBox="0 0 56 56"><rect x="15" y="18" width="26" height="20" rx="3"/><path d="M25 23l8 5-8 5z"/></svg>
+            </span>
+            <h3>Servicio 2</h3>
+            <p>Descripción breve del servicio, pendiente de que el equipo la confirme.</p>
+            <a class="enlace-flecha" href="contacto.html?servicio=2">Más información<span class="solo-lectores"> sobre el servicio 2</span> →</a>
+          </li>
+          <li class="tarjeta">
+            <span class="icono" aria-hidden="true">
+              <svg viewBox="0 0 56 56"><rect x="15" y="17" width="26" height="17" rx="2"/><path d="M22 40h12M28 34v6"/></svg>
+            </span>
+            <h3>Servicio 3</h3>
+            <p>Descripción breve del servicio, pendiente de que el equipo la confirme.</p>
+            <a class="enlace-flecha" href="contacto.html?servicio=3">Más información<span class="solo-lectores"> sobre el servicio 3</span> →</a>
+          </li>
+        </ul>
+        <a class="enlace-flecha" href="servicios.html">Ver todos los servicios →</a>
+      </div>
+    </section>
+
+    <!-- ============ FRANJA DE CONTACTO CON FORMULARIO CORTO ============ -->
+    <section class="seccion seccion-alterna" aria-labelledby="titulo-hablamos">
+      <div class="contenedor dos-columnas">
+        <div>
+          <h2 id="titulo-hablamos">¿Hablamos?</h2>
+          <p>Cuéntanos qué necesitas y te responderemos lo antes posible.</p>
+        </div>
+
+        <!-- Lo valida js/formulario.js. Sin servidor: el envío se simula -->
+        <form class="formulario" action="#" method="post" novalidate>
+          <p class="formulario__resumen error" tabindex="-1" hidden>No hemos podido enviar el formulario. Revisa los campos marcados.</p>
+          <div class="formulario__fila">
+            <div class="campo-grupo">
+              <label for="nombre">Nombre *</label>
+              <input class="campo" id="nombre" name="nombre" type="text" autocomplete="name" placeholder="Tu nombre" required
+                     data-error-vacio="Escribe tu nombre.">
+              <p class="campo-error" id="error-nombre" hidden></p>
+            </div>
+            <div class="campo-grupo">
+              <label for="correo">Correo electrónico *</label>
+              <input class="campo" id="correo" name="correo" type="email" autocomplete="email" placeholder="nombre@empresa.com" required
+                     data-error-vacio="Escribe tu correo electrónico."
+                     data-error-formato="Revisa el correo: debe tener la forma nombre@empresa.com.">
+              <p class="campo-error" id="error-correo" hidden></p>
+            </div>
+          </div>
+          <div class="campo-grupo">
+            <label for="mensaje">Mensaje *</label>
+            <textarea class="campo" id="mensaje" name="mensaje" rows="4" placeholder="¿En qué te podemos ayudar?" required
+                      data-error-vacio="Cuéntanos en qué te podemos ayudar."></textarea>
+            <p class="campo-error" id="error-mensaje" hidden></p>
+          </div>
+          <div class="casilla">
+            <input id="privacidad" name="privacidad" type="checkbox" required
+                   data-error-vacio="Para enviar el formulario, acepta la política de privacidad.">
+            <label for="privacidad">He leído y acepto la <a href="#">política de privacidad</a> *</label>
+          </div>
+          <p class="campo-error" id="error-privacidad" hidden></p>
+          <button class="boton-principal" type="submit">Enviar</button>
+          <!-- Zona de estado: vacía al cargar; aquí aparece «Formulario enviado» -->
+          <div class="formulario__estado" aria-live="polite"></div>
+          <p class="formulario__nota">* Campos obligatorios</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ PIE (igual en las 4 páginas) ============ -->
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie__bloques">
+        <div class="pie__bloque">
+          <img src="img/logo-negativo.png" alt="Antares Digital" width="122" height="64">
+          <p>Creación de contenidos formativos para empresas.</p>
+        </div>
+        <div class="pie__bloque">
+          <h2>Contacto</h2>
+          <dl>
+            <dt>Dirección</dt><dd>Dato de ejemplo</dd>
+            <dt>Teléfono</dt><dd>Dato de ejemplo</dd>
+            <dt>Correo electrónico</dt><dd>Dato de ejemplo</dd>
+          </dl>
+        </div>
+        <nav class="pie__bloque" aria-label="Enlaces del pie">
+          <h2>Enlaces</h2>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="sobre-nosotros.html">Sobre nosotros</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+        <div class="pie__bloque">
+          <h2>Redes sociales</h2>
+          <ul class="pie__redes">
+            <li><a href="#">Red 1</a></li>
+            <li><a href="#">Red 2</a></li>
+            <li><a href="#">Red 3</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pie__legal">
+        <p>© 2026 Antares Digital. Todos los derechos reservados.</p>
+        <ul>
+          <li><a href="#">Aviso legal</a></li>
+          <li><a href="#">Política de privacidad</a></li>
+          <li><a href="#">Política de cookies</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
